@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/ptweezy/cronstable:1.2.57-rebuild-20260926-36239005502-1-ubuntu
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./app-data:/etc/cronstable.d:ro
+    restart: unless-stopped

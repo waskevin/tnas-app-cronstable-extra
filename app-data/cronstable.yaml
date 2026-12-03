@@ -1,0 +1,8 @@
+jobs:
+  - name: example
+    command: echo replace-me
+    schedule: "0 * * * *"
+    captureStdout: true
+web:
+  listen:
+    - http://0.0.0.0:8080

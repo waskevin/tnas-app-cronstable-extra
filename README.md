@@ -11,3 +11,6 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
   used.
 - Real NAS evidence: `publish/extra100-cronstable-runtime-20261203.json`
 - Submission status: offline_only_not_submitted
+- Feedback: please open a GitHub Issue with the app version, architecture, logs, and reproduction steps.
+- App IDs: `cronstable-extra-tnas`, `cronstable-extra-tnas-arm64`
+- Package version: `1.0.0`
